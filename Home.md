@@ -13,7 +13,7 @@ Welcome to the el-easydraw wiki!
 
 ![screenshot-20221215-image-element](https://user-images.githubusercontent.com/250549/232452088-3c0e093b-10b2-4fe0-b666-939ba99c432b.jpg)
 
-## Zoom
+## Zoom and Scroll
 
 ![screenshot-20221214-scroll-and-zoom](https://user-images.githubusercontent.com/250549/232452259-a2bf2515-83eb-4ef0-a90b-a1942f74a047.png)
 
