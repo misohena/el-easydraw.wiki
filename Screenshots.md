@@ -1,5 +1,8 @@
 # Screenshots
 
+## CSS filter
+![screenshot-20230908-css-filter](https://github.com/misohena/el-easydraw/assets/250549/d9385cac-309d-4015-af20-717222c0a986)
+
 ## Glue Anchor Points and Shapes
 ![edraw-20230531-glue](https://github.com/misohena/el-easydraw/assets/250549/359e0fa2-7945-4bd5-959d-6f446166b562)
 
