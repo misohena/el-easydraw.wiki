@@ -1,5 +1,8 @@
 # Screenshots
 
+## Multi-line Text and leading
+![20240213_092832_text_leading](https://github.com/misohena/el-easydraw/assets/250549/71f3d791-b228-4811-9e66-5187a5481aa6)
+
 ## CSS filter
 ![screenshot-20230908-css-filter](https://github.com/misohena/el-easydraw/assets/250549/d9385cac-309d-4015-af20-717222c0a986)
 
