@@ -1,5 +1,8 @@
 # Screenshots
 
+## Generate LaTeX and Grid
+![20240329-shape-generator](https://github.com/misohena/el-easydraw/assets/250549/c3f1b82d-3158-4722-9264-0af78da1c007)
+
 ## Multi-line Text and leading
 ![20240213_092832_text_leading](https://github.com/misohena/el-easydraw/assets/250549/71f3d791-b228-4811-9e66-5187a5481aa6)
 
