@@ -1,4 +1,6 @@
 # Screenshots
+## Stroke Outside View Area with Freehand Tool
+![20240528_freehand_tool_outside](https://github.com/misohena/el-easydraw/assets/250549/fe3554d9-96dd-44fa-a36f-8441513072e5)
 
 ## Generate LaTeX and Grid
 ![20240329-shape-generator](https://github.com/misohena/el-easydraw/assets/250549/c3f1b82d-3158-4722-9264-0af78da1c007)
