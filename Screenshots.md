@@ -1,4 +1,7 @@
 # Screenshots
+## Marker Types
+![20250102-new-7-marker-types](https://github.com/user-attachments/assets/e8d1cce4-9dc6-475c-a386-afaa414b9457)
+
 ## Stroke Outside View Area with Freehand Tool
 ![20240528_freehand_tool_outside](https://github.com/misohena/el-easydraw/assets/250549/fe3554d9-96dd-44fa-a36f-8441513072e5)
 
