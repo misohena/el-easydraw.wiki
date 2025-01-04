@@ -1,4 +1,7 @@
 # Screenshots
+## Glue Position
+![20250104-glue-position](https://github.com/user-attachments/assets/ed9806a2-508e-48f3-8fbc-b4b18bf4f2a6)
+
 ## Marker Types
 ![20250102-new-7-marker-types](https://github.com/user-attachments/assets/e8d1cce4-9dc6-475c-a386-afaa414b9457)
 
