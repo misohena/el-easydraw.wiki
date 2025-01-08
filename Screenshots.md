@@ -1,4 +1,7 @@
 # Screenshots
+## Text Formatting
+![20250106_174838_text_formatting](https://github.com/user-attachments/assets/92cd717d-cbd3-4b54-b9a2-be5da43863bd)
+
 ## Glue Position
 ![20250104-glue-position](https://github.com/user-attachments/assets/ed9806a2-508e-48f3-8fbc-b4b18bf4f2a6)
 
